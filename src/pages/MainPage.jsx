@@ -26,6 +26,10 @@ function MainPage() {
         navigate('/user/manage')
     }
 
+    function goToModelManage() {
+        navigate('/model/manage')
+    }
+
     async function logout() {
         await api.post('/auth/logout');
         setUser(null);
@@ -49,6 +53,7 @@ function MainPage() {
     return (
         <div>
             {user.roleCd === 'ADMIN' ? <button onClick={goToUserManage}>사용자 관리</button> : ""}
+            {user.roleCd === 'ADMIN' ? <button onClick={goToModelManage}>모델 관리</button> : ""}
             <h2>ITAM</h2>
             <p><b>{user.userNm}</b>({user.deptNm})님, 환영합니다.</p>
             <p>이메일: {user.email} / 권한: {user.roleCd}</p>

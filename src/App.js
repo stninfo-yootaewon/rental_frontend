@@ -4,6 +4,7 @@ import MainPage from './pages/MainPage';
 import LoginPage from './pages/auth/LoginPage';
 import SignUpPage from './pages/auth/SignUpPage';
 import UserManagePage from './pages/admin/UserManagePage';
+import ModelManagePage from './pages/admin/ModelManagePage';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
 
         <Route element={<RoleRoute roles={['ADMIN']} />}>
           <Route path="/user/manage" element={<UserManagePage />} />
+          <Route path="/model/manage" element={<ModelManagePage />} />
         </Route>
       </Routes>
     </BrowserRouter>
