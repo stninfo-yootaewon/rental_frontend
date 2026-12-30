@@ -157,7 +157,7 @@ function EquipmentListPage() {
               <td>{equipment.categoryNm}</td>
               <td>{equipment.modelNm}</td>
               <td>{equipment.statusCd}</td>
-              <td></td>
+              <td>{equipment.renter}</td>
               <td>
                 <button onClick={() => setSelectedId(equipment.equipmentId)}>
                   상세

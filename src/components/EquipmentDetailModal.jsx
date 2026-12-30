@@ -108,7 +108,15 @@ function EquipmentDetailModal({ equipmentId, isAdmin, onClose }) {
                   <th>반납일</th>
                 </tr>
               </thead>
-              <tbody></tbody>
+              <tbody>
+                {equipment.rentals.map((r) => (
+                  <tr key={r.rentalDetailsId}>
+                    <td>{r.userNm}</td>
+                    <td>{r.startDt}</td>
+                    <td>{r.returnDt}</td>
+                  </tr>
+                ))}
+              </tbody>
             </table>
             <p>최근 수리</p>
             <table border="1">
